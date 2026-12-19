@@ -14,6 +14,6 @@ redirect_from:
 
 ## Formation
 
-- **2026–** — Magistère de Mathématiques, Paris-Saclay
+- **2026–20??** — Magistère de Mathématiques, Paris-Saclay
 - **2025–2026** — L2 Mathématiques, Paris-Saclay
 - **2024–2025** — L1 Double licence Maths–Éco, Rouen
